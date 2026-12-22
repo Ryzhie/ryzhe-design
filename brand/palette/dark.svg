@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="754" viewBox="0 0 450 754" font-family="ui-monospace, 'JetBrains Mono', monospace">
+<rect width="450" height="754" fill="#07070A"/>
+<text x="28" y="38" font-size="16" fill="#F2F1ED">RYZHE — dark neutrals and accents</text>
+<rect x="28" y="72" width="190" height="84" rx="6" fill="#07070A" stroke="#3D3D4A"/>
+<text x="28" y="169" font-size="11" fill="#C9C8C1">bg-canvas  #07070A</text>
+<rect x="232" y="72" width="190" height="84" rx="6" fill="#12121A" stroke="#3D3D4A"/>
+<text x="232" y="169" font-size="11" fill="#C9C8C1">bg-surface  #12121A</text>
+<rect x="28" y="181" width="190" height="84" rx="6" fill="#1C1C24" stroke="#3D3D4A"/>
+<text x="28" y="278" font-size="11" fill="#C9C8C1">bg-elevated  #1C1C24</text>
+<rect x="232" y="181" width="190" height="84" rx="6" fill="#1E1E27" stroke="#3D3D4A"/>
+<text x="232" y="278" font-size="11" fill="#C9C8C1">bg-hover  #1E1E27</text>
+<rect x="28" y="290" width="190" height="84" rx="6" fill="#2A2A34" stroke="#3D3D4A"/>
+<text x="28" y="387" font-size="11" fill="#C9C8C1">border-rule  #2A2A34</text>
+<rect x="232" y="290" width="190" height="84" rx="6" fill="#3D3D4A" stroke="#3D3D4A"/>
+<text x="232" y="387" font-size="11" fill="#C9C8C1">border-strong  #3D3D4A</text>
+<rect x="28" y="399" width="190" height="84" rx="6" fill="#F2F1ED" stroke="#3D3D4A"/>
+<text x="28" y="496" font-size="11" fill="#C9C8C1">text-ink  #F2F1ED</text>
+<rect x="232" y="399" width="190" height="84" rx="6" fill="#C9C8C1" stroke="#3D3D4A"/>
+<text x="232" y="496" font-size="11" fill="#C9C8C1">text-secondary  #C9C8C1</text>
+<rect x="28" y="508" width="190" height="84" rx="6" fill="#A5A4AE" stroke="#3D3D4A"/>
+<text x="28" y="605" font-size="11" fill="#C9C8C1">text-muted  #A5A4AE</text>
+<rect x="232" y="508" width="190" height="84" rx="6" fill="#8A7CD8" stroke="#3D3D4A"/>
+<text x="232" y="605" font-size="11" fill="#C9C8C1">color-signal  #8A7CD8</text>
+<rect x="28" y="617" width="190" height="84" rx="6" fill="#9C8FE6" stroke="#3D3D4A"/>
+<text x="28" y="714" font-size="11" fill="#C9C8C1">color-signal-hover  #9C8FE6</text>
+<rect x="232" y="617" width="190" height="84" rx="6" fill="#4BA3C3" stroke="#3D3D4A"/>
+<text x="232" y="714" font-size="11" fill="#C9C8C1">accent-data  #4BA3C3</text>
+</svg>

@@ -1,0 +1,14 @@
+# Licence
+
+Copyright © 2026 Rishi Patel. All rights reserved.
+
+This repository is private and proprietary. No part of it — the writing, the
+design tokens, the mark, the images, the code or the reference catalogue — may be
+copied, modified, distributed, sublicensed or used to build other work without
+the prior written permission of Rishi Patel.
+
+Third-party components are acknowledged in `references/references.md` and remain
+under their own licences (ReactBits components are MIT). Images contained in
+`brand/references/` and `brand/mark/signature-source-artwork.jpg` are Rishi
+Patel's own and are covered by this notice. No assets from any other site are
+included.
