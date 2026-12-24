@@ -70,7 +70,8 @@ markup tell; use straight quotes.
 - "A converter is far less forgiving than a compiler."
 - "The second run is the one I believe."
 - "A Kindle with the bootloader unlocked, and the write-up."
-- "The shelf is empty on purpose."
+- "Review not on file." (each book on the shelf, beside the writing in the
+  gallery: the review is the open slot, stated once, per book)
 - "No scan yet. One may come."
 - "I can draw. The evidence is two certificates from two schools eight years
   apart."

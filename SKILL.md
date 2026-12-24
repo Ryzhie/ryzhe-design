@@ -26,9 +26,10 @@ design skill disagree, **this skill wins**.
 
 1. **The token set is closed and enforced.** Five type sizes (12/14/16/20/26) and
    two display clamps, six spacing steps (4/8/16/32/64/128), one radius, four
-   measures, two faces, twelve colour slots per theme, nine page hues. No
-   arbitrary values, no new colours, no new sizes. Use the custom properties;
-   run the token check as the first build step.
+   measures, two faces, twelve colour slots per theme, the annotation ink beside
+   them, seven page hues and seven plate inks. No arbitrary values, no new
+   colours, no new sizes. Use the custom properties; run the token check as the
+   first build step.
 2. **Evidence first.** Every claim sits at the level it reached. Never invent a
    project, date, measurement, certificate detail or caption richer than the
    source. If the evidence does not exist, say so on the page.
@@ -39,9 +40,12 @@ design skill disagree, **this skill wins**.
 4. **State what a thing is, positively, once.** No antithesis ("not X, it's Y"),
    no manifesto, no slogan. The test: could a stranger have written this sentence
    about anyone? If yes, cut it.
-5. **One accent, one data colour, nine neutrals, nine page hues.** The global
-   accent `#8A7CD8` is the identity (dark) / `#4A3D8F` (paper). Page hues are
-   local, desaturated ink, used at full strength or not at all.
+5. **One accent, one data colour, nine neutrals, the annotation ink, seven page
+   hues and seven plate inks.** The global accent `#8A7CD8` is the identity
+   (dark) / `#4A3D8F` (paper). Page hues are local, desaturated ink, used at
+   full strength or not at all. A plate's title ink is the hue travelled toward
+   the text ink (`--page-ink-plate`), selected in the same `[data-page]` rule —
+   never the raw hue.
 6. **Leading belongs to the size.** Never split a size from its line height;
    never declare a `font-size` outside the token file.
 7. **One 10px squircle radius; recess is not elevation.** A hairline box is not a
@@ -53,10 +57,13 @@ design skill disagree, **this skill wins**.
 9. **Reveals fail open; reduced motion removes travel but keeps information;
    idle means zero rAF frames and zero running CSS animations.** The authorised
    exception is a canvas whose animation *is* the content, while in view, stopping
-   when it is not.
+   when it is not. One further exception, ratified: an opacity-only settle of at
+   most 200ms under reduced motion — no movement, CSS only, the 0-rAF gate
+   untouched.
 10. **Every text pair clears 4.5:1 in both themes (3:1 for non-text), measured.**
-    Page hues are measured against every surface, not chosen by eye. Surfaces and
-    inks are opaque; no alpha modifiers.
+    Page hues are measured against every surface, not chosen by eye, and every
+    plate ink is measured against its own plate with the raw hue printed beside
+    it. Surfaces and inks are opaque; no alpha modifiers.
 11. **Mobile is not a smaller desktop.** No horizontal pan, no accidental zoom, no
     tap target under 24px. Controls declare their own cursor (Tailwind v4 dropped
     `button { cursor: pointer }`).
@@ -66,8 +73,10 @@ design skill disagree, **this skill wins**.
 ## The identity, in one line
 
 Two layers, one person: **RYZHE** (the personal, creative layer) with **Rishi
-Patel** (the professional record) inside it. Express it structurally — two
-labelled groups in one navigation bar — never explain it in copy.
+Patel** (the professional record) inside it. Express it structurally — the mark,
+the `/rise/` key and the footer line carry the alias, the hero reads RISHI, and
+the spine is one index of five routes (About, Explorations, Gallery, Journey,
+Projects) with the complete map in the footer — never explain it in copy.
 
 ## Files
 
@@ -75,7 +84,8 @@ labelled groups in one navigation bar — never explain it in copy.
 - `references/voice.md` — how he writes, the antithesis ban, the stranger test.
 - `references/tokens.md` — the token values, copied from `globals.css`, verbatim.
 - `references/type.md` — the type scale and the two faces.
-- `references/colour.md` — the twelve slots, nine page hues, every measured ratio.
+- `references/colour.md` — the twelve slots, the annotation ink, seven page hues
+  and seven plate inks, every measured ratio.
 - `references/material.md` — the `.hw-*` hardware vocabulary, recess vs elevation.
 - `references/motion.md` — scroll model, easing, entrances, reduced motion, idle.
 - `references/components.md` — the inventory: what exists and where.

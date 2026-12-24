@@ -67,7 +67,7 @@ he does instead of asserting it.
   solve and CSS 3D behaving across browsers) and the temptation to add more
   objects or cut the callouts to make it "clean" — at that point it becomes a
   decorative drawing of a desk. Treatment **C** was kept as the runner-up for
-  `/about` or `/writing`.
+  `/about` or `/gallery/writing`.
 
 ## ReactBits (MIT)
 
@@ -100,6 +100,25 @@ or the chrome ban, the design lock and the chrome ban win.**
 | **mengto** | dither, editorial layout, glass, ink, motion systems, AI-slop audits | The print-process visual language; the AI-slop audit that produced `anti-patterns.md`. |
 | **Emil Kowalski** | animation craft, `review-animations`, `improve-animations`, `animation-performance`, `fix-layout-shift`, `animation-vocabulary`, `apple-design` | The motion tokens and the "purpose before animation" rules; the polish pass (PROT-36). |
 | **Jakub Krehel** | `better-typography`, `better-motion`, `better-layout`, `better-colors`, `better-accessibility`, `interface-review`, `viewport-audit` | The gutter, leading, target-size and viewport audits (PROT-36). |
+
+## The council decision records (v1.1.0)
+
+The six v1.1.0 amendments were decided in the design council's records before
+this release folded them in. They are sources of rules, not sites, and they live
+in the council's working files, not this repository:
+
+| Record | What it decided | What the library took |
+| --- | --- | --- |
+| `pick.md` §A1 (00:55, ratified by THE DICTATOR 00:53) | the reduced-motion settle: an opacity-only fade of at most 200ms, no movement, CSS only, the 0-rAF gate untouched | the settle as ratified law in `motion.md` |
+| `pick.md` §A3 (00:55) | the ring's contract widens to "a value the record can defend": a measurement, a count, or an official graded result; the site carries one letter grade (Additional Mathematics, "A") and it earns the ring | the ring rule in `brand.md`, evidence first |
+| `pick.md` §A2 (00:55) | paper mass `#5B4CA8` measured against the locked `#4A3D8F`: viable, weaker everywhere, no job the locked value cannot do | decision §0008, measured-alternate-not-adopted |
+| `plate-ink-ruling.md` (03:45) | the seven `--plate-ink-*` slots ratified as a legitimate token-set extension, with the plate-pairing gate section | the slots and the gate in `tokens.md` and `colour.md` |
+| `v1.1.0-amendments.md` | the consolidated amendment list for this release | the release itself |
+
+Route reality (writing at `/gallery/writing`, the seven-route map) and the
+shelf's ground truth (the vault holds ten real entries) were verified directly
+against the site at main `3d23f90` — the five MARGINALIA seam PRs (#17, #26,
+#27, #28, #29, merged 06:16:39Z) are the provenance for the as-built state.
 
 ## What is deliberately absent
 

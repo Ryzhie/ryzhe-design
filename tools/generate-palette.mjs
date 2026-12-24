@@ -18,10 +18,7 @@ if (!cssPath) {
 }
 const css = readFileSync(cssPath, "utf8");
 
-const blockFrom = (marker) => {
-  const start = css.indexOf(marker);
-  if (start < 0) throw new Error(`marker not found: ${marker}`);
-  const open = css.indexOf("{", start);
+const blockFromAt = (open) => {
   let depth = 0;
   for (let i = open; i < css.length; i++) {
     if (css[i] === "{") depth++;
@@ -30,7 +27,24 @@ const blockFrom = (marker) => {
       if (depth === 0) return css.slice(open + 1, i);
     }
   }
-  throw new Error(`unbalanced block: ${marker}`);
+  throw new Error(`unbalanced block at ${open}`);
+};
+
+const blockFrom = (marker) => {
+  const start = css.indexOf(marker);
+  if (start < 0) throw new Error(`marker not found: ${marker}`);
+  return blockFromAt(css.indexOf("{", start));
+};
+
+/* The hue blocks may carry comments between the opener and the first
+   declaration, so anchor on the variable and walk back to its block's brace. */
+/* --hue-home appears once per theme block, dark first; anchor each on its own
+   occurrence so comments between the opener and the declaration are fine. */
+const hueBlock = (occurrence) => {
+  let at = -1;
+  for (let i = 0; i <= occurrence; i++) at = css.indexOf("--hue-home", at + 1);
+  if (at < 0) throw new Error("--hue-home occurrence not found");
+  return blockFromAt(css.lastIndexOf("{", at));
 };
 
 const vars = (body) => {
@@ -43,8 +57,8 @@ const vars = (body) => {
 
 const dark = Object.fromEntries(vars(blockFrom("/* ── RYZHE · instrument dark")));
 const paper = Object.fromEntries(vars(blockFrom("/* ── Archive paper")));
-const darkHues = Object.fromEntries(vars(blockFrom(":root,\n[data-theme=\"dark\"] {\n  --hue-home")));
-const paperHues = Object.fromEntries(vars(blockFrom("[data-theme=\"paper\"] {\n  --hue-home")));
+const darkHues = Object.fromEntries(vars(hueBlock(0)));
+const paperHues = Object.fromEntries(vars(hueBlock(1)));
 
 const NEUTRALS = [
   "--bg-canvas",
@@ -62,15 +76,13 @@ const NEUTRALS = [
 ];
 
 const ROUTES = [
-  ["/", "home", "violet"],
+  ["/", "home", "cobalt"],
   ["/about", "about", "ochre"],
   ["/projects", "projects", "cyan"],
   ["/explorations", "explorations", "moss"],
-  ["/writing", "writing", "rose"],
-  ["/library", "library", "brass"],
-  ["/hobbies", "hobbies", "magenta"],
-  ["/profile", "profile", "slate"],
-  ["/links", "links", "blue"],
+  ["/gallery", "gallery", "rose"],
+  ["/journey", "journey", "slate"],
+  ["/socials", "socials", "blue"],
 ];
 
 const SW = 190;
@@ -155,7 +167,7 @@ const hueRows = ROUTES.map(([route, key, name]) => [
 ]);
 writeFileSync(
   join(process.cwd(), "brand/palette/page-hues.svg"),
-  sheet("RYZHE — nine page hues, dark and paper", hueRows, "#07070A")
+  sheet("RYZHE — seven page hues, dark and paper", hueRows, "#07070A")
 );
 
 console.log("wrote brand/palette/{dark,paper,page-hues}.svg");

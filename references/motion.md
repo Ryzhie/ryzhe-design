@@ -71,6 +71,14 @@ never disables a component that carries meaning. Scroll-behaviour becomes auto;
 animations and transitions collapse to 0.01ms; the plate curtain is removed; the
 reveal's "out" state renders visible; press transforms are off.
 
+**The one ratified exception — the settle.** An opacity-only settle of at most
+200ms is allowed under reduced motion where a state change needs a visible
+answer: no movement of any kind, CSS only, and the 0-rAF gate untouched — idle
+still means zero rAF frames and zero running CSS animations. Travel stays
+removed; only the fade survives, and the strict 0.01ms collapse remains the
+default for everything else. Ratified by THE DICTATOR, 00:53 London,
+24 December 2026 (council `pick.md` §A1); this is law, not a proposal.
+
 ## Idle
 
 **Idle means zero rAF frames and zero running CSS animations.**
