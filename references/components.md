@@ -8,7 +8,7 @@ relative to `src/components/` (routes under `src/app/`) in `Ryzhie/PORTFOLIO`.
 
 | Component | What it is | Where |
 | --- | --- | --- |
-| `SiteHeader` | sticky header: wordmark, two-layer nav (RYZHE / Rishi Patel), theme switch, volume, `Write to me`, menu | every route |
+| `SiteHeader` | the spine: mark and `/rise/` key, one flat index of the five routes (About, Explorations, Gallery, Journey, Projects), `Write to me` at the foot; below 1200px the Top Seam replaces it | every route except the card |
 | `SiteFooter` | the complete index of pages, feed link, `The same person, off the record: RYZHE.` | every route |
 | `shell/ShellCursor` | the reticle cursor; locks to targets from one `cursor-targets` vocabulary | every route |
 | `shell/GradualBlur` | controlled blur at a viewport edge | route seams |
@@ -33,6 +33,7 @@ relative to `src/components/` (routes under `src/app/`) in `Ryzhie/PORTFOLIO`.
 | `motion/MotionProvider` | one rAF, dirty-flag scroll writer |
 | `bits/AnimatedContent` | content that animates on state change, fails open |
 | `bits/ClickSpark` | pointer feedback on press |
+| `bits/MarginalNote` + `annotations` | the MARGINALIA system: `Annotated` (underline / ring) and the bracketed note in the gutter; three marks, a closed set; the ring marks a value the record can defend (see `brand.md`). Record routes, the desk, the gallery |
 
 ## Image language
 
@@ -61,15 +62,18 @@ relative to `src/components/` (routes under `src/app/`) in `Ryzhie/PORTFOLIO`.
 | `projects/WhatIHave` | evidence slot; says "Awaiting evidence" when empty | `/projects/[slug]` |
 | `projects/artefacts/{Laptop,Arm}` | isometric SVG objects that move one at a time, only in view | `/explorations` |
 | `projects/reactbits/{ScrollStack,WarmTooltip}` | scroll stack; tooltip that is always in the document | routes |
-| `profile/…` | certificate plates, metal record, skill gauges | `/profile` |
-| `library/Bookshelf` · `EmptyShelf` | the shelf; empty state is honest | `/library` |
-| `hobbies/SolveGauge` · `StringHarmonics` · `VideoSlot` · `CubeDrawing` · `ReadingShelf` | the hobby artefacts with real interaction | `/hobbies` |
+| `journey/_components/{CertificateIndex,CertificateShelf,ReflectiveCard,SloshGauge,ToolGlass}` | the formal record: certificate plates and their halftone scans, the reflective cards, gauges | `/journey` |
+| `library/Bookshelf` · `EmptyShelf` | the shelf beside the writing in the gallery; each book prints its honest open slot ("Review not on file"), and the empty state renders only at zero entries | `/gallery` |
+| `hobbies/{SolveGauge,StringHarmonics,VideoSlot,LevelMark,ReadingShelf}` | the artefacts with real interaction, composed as the explorations sheets | `/explorations` |
 
 ## Writing
 
+Writing is served at `/gallery/writing` from `vault/writing`; the gallery page
+holds the register rows and the search cabinet that covers writing and shelf
+together.
+
 | Component | What it is |
 | --- | --- |
-| `writing/WritingIndex` | the archive index |
 | `writing/WritingSearch` | server-filtered search, present in the HTML with JS off |
 | `writing/ArticleBody` · `ArticleSidebar` · `SourceStack` · `ReadingProgress` | the article |
 

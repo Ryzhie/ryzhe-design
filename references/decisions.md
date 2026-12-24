@@ -72,10 +72,12 @@ rules, artefacts and section marks. The hue is declared once as `--hue-<route>`,
 selected by `data-page`, and read everywhere as `--page-hue` through a registered
 `@property` so a page arrives in its colour over 240ms rather than flipping. Each
 hue is a desaturated ink that clears 4.5:1 against every surface of its theme;
-`check:contrast` measures all nine routes in both themes, so the hues are measured
-rather than chosen by eye. The global accent stays the identity colour on every
-route; page hues are local and never quiet (a hue at low alpha over near-black
-loses its chroma).
+`check:contrast` measures all seven routes in both themes, so the hues are
+measured rather than chosen by eye. The global accent stays the identity colour
+on every route; page hues are local and never quiet (a hue at low alpha over
+near-black loses its chroma). Each route also carries a plate ink — the hue
+travelled toward the text ink, selected in the same `[data-page]` rule and read
+only through `--page-ink-plate` (see `colour.md`).
 
 ## 0006 — The one radius became a 10px squircle (added)
 
@@ -103,3 +105,19 @@ not palette entries. `check:tokens` is unchanged. The constraint that keeps it a
 material rather than a theme is intent: metal only for something operated by hand,
 or a plate that holds such controls; type, portrait, essay and record paper stay
 paper. (Authored on `swarm/material`, PROT-73; verify merge status.)
+
+## 0008 — The paper accent stays `#4A3D8F`; the brighter mass is recorded, not adopted (added; measured-alternate-not-adopted)
+
+A brighter paper mass, `#5B4CA8`, was measured against the locked `#4A3D8F` with
+the same WCAG 2.1 method that reproduces this bible's published table (council
+`pick.md` §A2, 24 December 2026; PROT-192's independent measurements agree to
+the hundredth). The candidate is viable — 6.32/6.21/5.78/5.32:1 on
+canvas/surface/elevated/hover, and 6.61:1 for on-signal text — so it passes
+every paper floor, but it is measurably weaker on every paper surface (worst
+pair 5.32 vs 6.87) and names no job the locked value cannot do. The bible's own
+rule decides it: the paper accent is deliberately darker to reach contrast, and
+the two theme values are one slot with two measured answers. **Decision: keep
+`#4A3D8F`.** `#5B4CA8` stands as the measured brighter-mass alternate; the
+recommendation and its numbers are recorded here so the question stays answered
+without being re-opened. No build change was made or proposed — this is a
+ratification record, not an amendment.

@@ -5,9 +5,11 @@ measure and face lives in one file, `src/app/globals.css`, and
 `scripts/check-tokens.mjs` runs as the first step of `npm run build` so a value
 outside the set cannot ship.
 
-The block below is copied verbatim from the live token file (branch
-`swarm/integration` of `Ryzhie/PORTFOLIO`, 22 Dec 2026). If it drifts from the
-site, the site is right and this file is a bug; re-extract rather than retype.
+The block below is copied verbatim from the live token file of
+`Ryzhie/PORTFOLIO`: the slot, type, radius and measure sections as captured at
+v1.0.0 (22 Dec 2026), the page-hue and plate-ink sections re-extracted at main
+`3d23f90` (24 Dec 2026). If it drifts from the site, the site is right and this
+file is a bug; re-extract rather than retype.
 
 ```css
 @theme inline {
@@ -94,7 +96,7 @@ site, the site is right and this file is a bug; re-extract rather than retype.
   --spotlight-rgb: 74, 61, 143;
 }
 
-/* ── page hues ───────────────────────────────────────────────────────────────
+/* ── page hues and plate inks ────────────────────────────────────────────────
    Every route carries its own hue inside one system. The neutrals, the type
    scale, the radius and the spacing do not change; what changes is the page's
    accent, used for that page's interactive states, its rules, its artefacts
@@ -109,27 +111,55 @@ site, the site is right and this file is a bug; re-extract rather than retype.
    the mark, the focus ring and the primary action are `--color-signal`. */
 :root,
 [data-theme="dark"] {
-  --hue-home: var(--color-signal); /* violet */
+  /* The home takes the fold's blue family — the cobalt of the moodboard and the
+     blue the art throws — rather than the identity violet, so the page's line
+     and the plate's ink sit in one family. The accent and the data colour are
+     separate tokens and stay where they are. */
+  --hue-home: #4C8DFF; /* cobalt — held to 5.17:1 on near-black */
   --hue-about: #AB7E4E; /* ochre */
   --hue-projects: #3D92A4; /* cyan */
   --hue-explorations: #689169; /* moss */
-  --hue-writing: #B37877; /* rose */
-  --hue-library: #C9A45E; /* brass */
-  --hue-hobbies: #A97999; /* magenta */
-  --hue-profile: #7C889B; /* slate */
-  --hue-links: #7686C6; /* blue */
+  --hue-gallery: #B37877; /* rose — the value the writing page held */
+  --hue-journey: #7C889B; /* slate — the value the profile page held */
+  --hue-socials: #7686C6; /* blue — the value the card route held */
+
+  /* The plate's ink: the same seven, travelled 76% toward the text ink. That
+     is the shallowest mix that keeps every hue above 4.5:1 on the plate with
+     margin — the grain layer costs about 0.6 of the ratio, so a mix that only
+     just clears on the token plate does not clear on the painted one. Change a
+     hue and its plate ink has to be re-derived by the same rule (the mix,
+     rounded to hex); `npm run check:contrast` measures every one against its
+     own plate and fails if it does not clear.
+     Literal rather than a `color-mix` because the painted-contrast harness
+     reads the computed colour, and a mix computes to `oklab()`, which its
+     rgb() parser cannot read — a token the gate cannot measure is not a
+     verified token. */
+  --plate-ink-home: #75A7FD;
+  --plate-ink-about: #BC9974;
+  --plate-ink-projects: #6EA9B5;
+  --plate-ink-explorations: #88A887;
+  --plate-ink-gallery: #C39492;
+  --plate-ink-journey: #97A0AE;
+  --plate-ink-socials: #929FD0;
 }
 
 [data-theme="paper"] {
-  --hue-home: var(--color-signal);
+  --hue-home: #1E4FA8; /* the same blue, deepened to hold 5.91:1 on paper */
   --hue-about: #7C5E3E;
   --hue-projects: #376B77;
   --hue-explorations: #506A50;
-  --hue-writing: #825958;
-  --hue-library: #6B5217;
-  --hue-hobbies: #795A6F;
-  --hue-profile: #5A6474;
-  --hue-links: #43548A;
+  --hue-gallery: #825958;
+  --hue-journey: #5A6474;
+  --hue-socials: #43548A;
+
+  /* The plate's ink, deepened for paper — see the dark theme's note. */
+  --plate-ink-home: #1D4080;
+  --plate-ink-about: #604A32;
+  --plate-ink-projects: #2F545C;
+  --plate-ink-explorations: #40533F;
+  --plate-ink-gallery: #654745;
+  --plate-ink-journey: #474F59;
+  --plate-ink-socials: #36436A;
 }
 
 /* The one slot components read. Registered so the value is a colour the
@@ -151,15 +181,22 @@ site, the site is right and this file is a bug; re-extract rather than retype.
 /* One rule per route. A route wrapper may carry `data-page` itself — that is
    what makes the hue server-rendered — and the shell otherwise sets it on the
    document element for the route it is showing. */
-[data-page="home"] { --page-hue: var(--hue-home); }
-[data-page="about"] { --page-hue: var(--hue-about); }
-[data-page="projects"] { --page-hue: var(--hue-projects); }
-[data-page="explorations"] { --page-hue: var(--hue-explorations); }
-[data-page="writing"] { --page-hue: var(--hue-writing); }
-[data-page="library"] { --page-hue: var(--hue-library); }
-[data-page="hobbies"] { --page-hue: var(--hue-hobbies); }
-[data-page="profile"] { --page-hue: var(--hue-profile); }
-[data-page="links"] { --page-hue: var(--hue-links); }
+[data-page="home"] { --page-hue: var(--hue-home); --page-ink-plate: var(--plate-ink-home); }
+/* On the document root the home's hue has to outrank the theme's own
+   `:root` declaration, which sets the accent: same specificity would leave the
+   paper theme showing the violet on the root while the page's own wrapper read
+   the cyan. One element selector settles it in both themes. */
+html[data-page="home"] { --page-hue: var(--hue-home); --page-ink-plate: var(--plate-ink-home); }
+[data-page="about"] { --page-hue: var(--hue-about); --page-ink-plate: var(--plate-ink-about); }
+[data-page="projects"] { --page-hue: var(--hue-projects); --page-ink-plate: var(--plate-ink-projects); }
+[data-page="explorations"] { --page-hue: var(--hue-explorations); --page-ink-plate: var(--plate-ink-explorations); }
+[data-page="gallery"] { --page-hue: var(--hue-gallery); --page-ink-plate: var(--plate-ink-gallery); }
+[data-page="journey"] { --page-hue: var(--hue-journey); --page-ink-plate: var(--plate-ink-journey); }
+[data-page="socials"] { --page-hue: var(--hue-socials); --page-ink-plate: var(--plate-ink-socials); }
+/* Socials sits in its own route group, so — like the card route before it —
+   the page puts its hue on the document root with `:has`, and a scan that
+   reads only the root still sees the page's colour. */
+html:has([data-page="socials"]) { --page-hue: var(--hue-socials); --page-ink-plate: var(--plate-ink-socials); }
 
 /* Two values derived from the hue, declared wherever the hue is, so a wrapper
    that selects a page gets all three and no component has to mix its own.
@@ -237,7 +274,7 @@ See `decisions.md` §0001.
 | type sizes | 5 (12 / 14 / 16 / 20 / 26 px) + 2 display clamps |
 | spacing steps | 6 (4 / 8 / 16 / 32 / 64 / 128 px) |
 | radius | 1 (10 px, drawn as a squircle) |
-| colour slots | 12 per theme (9 neutrals, one accent, one accent-hover, one data) + 9 page hues |
+| colour slots | 12 per theme (9 neutrals, one accent, one accent-hover, one data), the annotation ink `--annot` beside them (MARGINALIA), 7 page hues + 7 plate inks |
 | faces | 2 (Bricolage Grotesque, JetBrains Mono) |
 | measures | 4 (page 1180, rail 820, measure 62ch, brief 44ch) |
 
@@ -267,6 +304,7 @@ muted                           8.16      7.56      6.87      6.71
 accent                          5.71      5.28      4.80      4.69
 accent-hover                    7.17      6.64      6.03      5.89
 data                            7.02      6.50      5.90      5.77
+annot                           8.03      7.43      6.75      6.60
 on-accent 5.58   on-ink 17.80
 
 PAPER                         canvas   surface  elevated     hover
@@ -276,8 +314,12 @@ muted                           5.97      5.87      5.46      5.02
 accent                          8.17      8.03      7.47      6.87
 accent-hover                   10.28     10.09      9.40      8.64
 data                            5.97      5.86      5.46      5.02
+annot                           7.15      7.02      6.54      6.01
 on-accent 8.54   on-ink 17.20
 ```
+
+(`annot` is the MARGINALIA annotation ink `--annot`, PR Ryzhie/PORTFOLIO#17 —
+see `colour.md`.)
 
 ## Surfaces and inks are opaque
 

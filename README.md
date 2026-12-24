@@ -7,8 +7,9 @@ that must never break, and maps every reference file.
 
 The short version: two layers, one person — *RYZHE* (the personal, creative layer)
 with *Rishi Patel* (the professional record) inside it; a closed token set; one
-accent and nine measured page hues; evidence first; no chrome that encodes
-nothing; reveals that fail open; updates as new releases, never replacements.
+accent, seven measured page hues and their plate inks; evidence first; no chrome
+that encodes nothing; reveals that fail open; updates as new releases, never
+replacements.
 
 ## Layout
 
@@ -28,6 +29,6 @@ LICENSE
 ## Versioning
 
 Updates are new versions, not replacements. Every old version stays reachable by
-its tag. See [docs/versioning.md](docs/versioning.md). Current: **v1.0.0**.
+its tag. See [docs/versioning.md](docs/versioning.md). Current: **v1.1.0**.
 
 All rights reserved, Rishi Patel. Private.

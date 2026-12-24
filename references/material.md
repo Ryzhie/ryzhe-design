@@ -14,7 +14,7 @@ shade (a cavity).**
 
 | class | what it is | where it lives |
 | --- | --- | --- |
-| `.hw-panel` | a brushed face, lit at the top edge, shaded at its foot | the `/gate` keypad plate, the library shelf board |
+| `.hw-panel` | a brushed face, lit at the top edge, shaded at its foot | the `/gate` keypad plate, the gallery's shelf board |
 | `.hw-well` | material removed: dark inside, shadowed lip, lit bottom rim | gate slots, theme-switch track, volume channel, skill meter, speaker plate |
 | `.hw-key` | material added: a bevel, a foot, 1px of travel on press | `Write to me`, menu button, `Check code`, status bezel |
 | `.hw-grille` | perforated face, holes at a 4px pitch | the volume control's speaker plate |
