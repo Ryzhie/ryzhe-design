@@ -19,7 +19,8 @@ references/   brand, voice, tokens, type, colour, material, motion,
               components, anti-patterns, decisions, lessons, references
 brand/        mark/ (signature, favicons, source artwork)
               palette/ (swatches generated from the tokens)
-              references/ (his own supplied reference images)
+              references/ (his own supplied reference images; moodboard.html is
+                           the picture-version board of all 72 references)
 tools/        generate-palette.mjs
 docs/         versioning.md
 CHANGELOG.md
@@ -29,6 +30,6 @@ LICENSE
 ## Versioning
 
 Updates are new versions, not replacements. Every old version stays reachable by
-its tag. See [docs/versioning.md](docs/versioning.md). Current: **v1.1.0**.
+its tag. See [docs/versioning.md](docs/versioning.md). Current: **v1.2.0**.
 
 All rights reserved, Rishi Patel. Private.
