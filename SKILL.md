@@ -92,7 +92,16 @@ Projects) with the complete map in the footer — never explain it in copy.
 - `references/anti-patterns.md` — the chrome ban, AI-slop tells, engineering tells.
 - `references/decisions.md` — the ADRs, one paragraph each.
 - `references/lessons.md` — measured findings worth never repeating.
-- `references/references.md` — every source we looked at: took, rejected, why.
+- `references/references.md` — every source we looked at: took, rejected, why,
+  and every committed reference picture with its row.
+- `references/design-record.md` — the design record: Rishi's own design
+  statements and corrections, and the rulings that followed (direction-v3 and
+  A1–A14) with their why.
+- `brand/references/moodboard.html` (and `moodboard.png`) — the picture-version
+  board: all 72 reference pictures on one sheet, each with a short label.
+- `brand/references/hardware/`, `brand/references/moodboard/`,
+  `brand/references/language/`, `brand/references/pale-yellow-guitar.png` — the
+  committed reference pictures (his own uploads only; others linked, never copied).
 - `brand/mark/` — the signature mark, favicon rasters, the source artwork, usage.
 - `brand/palette/` — swatch sheets generated from the tokens, never eyeballed.
 

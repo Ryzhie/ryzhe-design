@@ -5,6 +5,37 @@ follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this proje
 uses [Semantic Versioning](https://semver.org/). An old version is always reachable
 by its tag; see `docs/versioning.md`.
 
+## [1.2.0] — 2026-12-25
+
+The release that puts the design conversation into the repository: the picture
+mood board and the design record. A minor bump: new reference material and a
+new document; no existing rule is invalidated.
+
+### Added
+
+- `references/design-record.md` — what was decided and why: Rishi's own design
+  statements and corrections in his words (22–24 Dec), the law (direction-v3,
+  A1–A14) summarised ruling by ruling with its reason, and where each record
+  lives (`council/design/*.md`, threads PROT-2, PROT-172, PROT-182).
+- `brand/references/moodboard.html` and `brand/references/moodboard.png` — the
+  picture-version mood board: 72 reference pictures on one sheet (8 hardware,
+  42 moodboard, 22 language), each with a short label — what it is, what he
+  said, what we took, what we rejected.
+- `brand/references/hardware/` — the eight hardware photographs, given clean
+  names (22 Dec).
+- `brand/references/moodboard/` — the 42-picture moodboard batch (23 Dec).
+- `brand/references/language/` — the CRT, ILIAD, dossier, LED, toy console,
+  translucent keyboard, seven interface plates, gradient clouds, type studies,
+  the hand-drawn layout sketch (22–24 Dec).
+
+### Changed
+
+- `references/references.md` — the reference catalogue now carries a row for
+  every committed picture (file, what it is, what he said, what we took, what we
+  rejected); the "eight hardware photographs are not committed" note is
+  superseded by the committed files.
+- `SKILL.md`, `README.md` — index the design record and the reference board.
+
 ## [1.1.0] — 2026-12-24
 
 The release that folds the council's six v1.1.0 amendments into the library, so
