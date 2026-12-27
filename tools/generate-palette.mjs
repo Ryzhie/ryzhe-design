@@ -79,7 +79,7 @@ const ROUTES = [
   ["/", "home", "cobalt"],
   ["/about", "about", "ochre"],
   ["/projects", "projects", "cyan"],
-  ["/explorations", "explorations", "moss"],
+  ["/explorations", "explorations", "violet"],
   ["/gallery", "gallery", "rose"],
   ["/journey", "journey", "slate"],
   ["/socials", "socials", "blue"],
