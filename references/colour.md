@@ -42,18 +42,21 @@ declared once as `--hue-<route>` and read everywhere as `--page-hue`.
 | `/` | cobalt | `#4C8DFF` | `#1E4FA8` |
 | `/about` | ochre | `#AB7E4E` | `#7C5E3E` |
 | `/projects` | cyan | `#3D92A4` | `#376B77` |
-| `/explorations` | moss | `#689169` | `#506A50` |
+| `/explorations` | violet | `#8A7CD8` | `#4A3D8F` |
 | `/gallery` | rose | `#B37877` | `#825958` |
 | `/journey` | slate | `#7C889B` | `#5A6474` |
 | `/socials` | blue | `#7686C6` | `#43548A` |
 
-The map is the site as built at main `3d23f90`: seven routes. Writing lives at
-`/gallery/writing` (the gallery holds the rose the writing page held); the
-record routes are `/projects` and `/journey` (journey holds the slate the
-profile page held); the card is `/socials` (it holds the blue the card route
-held). The home was re-hued from the identity violet to cobalt — the fold's blue
-family, Rishi's ruling, 23 December 2026 — and the global accent did not move:
-cobalt arrives as a measured `--hue-home` update, never as the accent.
+The map is the site as built at main `3d23f90`, with the explorations re-hue of
+27 December 2026: seven routes. Writing lives at `/gallery/writing` (the gallery
+holds the rose the writing page held); the record routes are `/projects` and
+`/journey` (journey holds the slate the profile page held); the card is
+`/socials` (it holds the blue the card route held). The home was re-hued from
+the identity violet to cobalt — the fold's blue family, Rishi's ruling, 23
+December 2026 — and the global accent did not move: cobalt arrives as a measured
+`--hue-home` update, never as the accent. The explorations page was re-hued from
+moss to the identity violet on 27 December 2026 (Rishi's directive), using the
+existing `--color-signal` token — no new colour entered the set.
 
 Generated sheet, dark and paper side by side: `brand/palette/page-hues.svg`.
 
@@ -84,7 +87,7 @@ ratified 03:45, 24 December 2026):
 | `/` | `#75A7FD` | `#1D4080` |
 | `/about` | `#BC9974` | `#604A32` |
 | `/projects` | `#6EA9B5` | `#2F545C` |
-| `/explorations` | `#88A887` | `#40533F` |
+| `/explorations` | `#A198DF` | `#3B336E` |
 | `/gallery` | `#C39492` | `#654745` |
 | `/journey` | `#97A0AE` | `#474F59` |
 | `/socials` | `#929FD0` | `#36436A` |
@@ -103,7 +106,9 @@ ratified 03:45, 24 December 2026):
    paper at 5.45:1, and the lowest on any surface is its hover at 4.58:1.
 4. **The global accent stays the identity colour.** `#8A7CD8` is the mark, the
    focus ring and the primary action on every route. Page hues are local, and a
-   re-hue (cobalt at home) never touches the accent.
+   re-hue (cobalt at home) never touches the accent; the explorations page now
+   aliases the accent (`var(--color-signal)`) as its hue, so its page colour and
+   the identity accent are one.
 5. **Page colour arrives only through the API.** `.page-ink`, `.page-mark`,
    `.page-stroke`, `.page-accent`, `.page-rule`, `.page-edge`, `.page-underline`,
    `.page-chip`, `.page-section`. Nothing hardcodes a page colour; on a plate,
@@ -115,8 +120,8 @@ ratified 03:45, 24 December 2026):
 
 ## Measured page-hue contrast
 
-`check:contrast` output at main `3d23f90`. Text 4.5:1 on every surface, non-text
-3:1 on the canvas:
+`check:contrast` output at main `3d23f90`, with the explorations re-hue measured
+27 December 2026. Text 4.5:1 on every surface, non-text 3:1 on the canvas:
 
 | Route | Theme | Hue | canvas | surface | elevated | hover |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -124,8 +129,8 @@ ratified 03:45, 24 December 2026):
 | `/` | paper | `#1E4FA8` | 7.03 | 6.90 | 6.43 | 5.91 |
 | `/about` | dark | `#AB7E4E` | 5.58 | 5.17 | 4.69 | 4.59 |
 | `/about` | paper | `#7C5E3E` | 5.46 | 5.36 | 4.99 | 4.59 |
-| `/explorations` | dark | `#689169` | 5.60 | 5.18 | 4.71 | 4.60 |
-| `/explorations` | paper | `#506A50` | 5.47 | 5.37 | 5.00 | 4.60 |
+| `/explorations` | dark | `#8A7CD8` | 5.71 | 5.28 | 4.80 | 4.69 |
+| `/explorations` | paper | `#4A3D8F` | 8.17 | 8.03 | 7.47 | 6.87 |
 | `/gallery` | dark | `#B37877` | 5.62 | 5.21 | 4.73 | 4.62 |
 | `/gallery` | paper | `#825958` | 5.47 | 5.37 | 5.00 | 4.60 |
 | `/journey` | dark | `#7C889B` | 5.61 | 5.19 | 4.72 | 4.61 |
@@ -140,9 +145,9 @@ ratified 03:45, 24 December 2026):
 The gate's PLATE INK section: each plate ink against its own plate (the surface
 mixed 10% toward the hue in oklab, computed at runtime), with the raw hue
 printed beside it as the number the ink exists to fix. Every pairing clears
-4.5:1 with margin — 6.38–7.74:1 across the fourteen pairings at this head
+4.5:1 with margin — 6.38–8.49:1 across the fourteen pairings at this head
 (6.31–7.85:1 as ratified at PR #19's head); the raw hue on the plate computes
-4.66–5.92:1 at token level, which is why the ink exists.
+4.66–6.79:1 at token level, which is why the ink exists.
 
 | Route | Theme | Plate | Ink | ink on plate | raw hue on plate |
 | --- | --- | --- | --- | --- | --- |
@@ -150,8 +155,8 @@ printed beside it as the number the ink exists to fix. Every pairing clears
 | `/` | paper | `#DDE3E8` | `#1D4080` | 7.74 | 5.92 |
 | `/about` | dark | `#1F1C20` | `#BC9974` | 6.38 | 4.68 |
 | `/about` | paper | `#E8E3DB` | `#604A32` | 6.52 | 4.66 |
-| `/explorations` | dark | `#1A1D21` | `#88A887` | 6.44 | 4.71 |
-| `/explorations` | paper | `#E2E5DD` | `#40533F` | 6.52 | 4.69 |
+| `/explorations` | dark | `#1C1B2A` | `#A198DF` | 6.51 | 4.80 |
+| `/explorations` | paper | `#E1E0E5` | `#3B336E` | 8.49 | 6.79 |
 | `/gallery` | dark | `#201B22` | `#C39492` | 6.42 | 4.73 |
 | `/gallery` | paper | `#E8E3DE` | `#654745` | 6.48 | 4.68 |
 | `/journey` | dark | `#1B1C25` | `#97A0AE` | 6.42 | 4.72 |
