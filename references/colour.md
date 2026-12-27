@@ -47,8 +47,7 @@ declared once as `--hue-<route>` and read everywhere as `--page-hue`.
 | `/journey` | slate | `#7C889B` | `#5A6474` |
 | `/socials` | blue | `#7686C6` | `#43548A` |
 
-The map is the site as built at main `3d23f90`, with the explorations re-hue of
-27 December 2026: seven routes. Writing lives at `/gallery/writing` (the gallery
+The map is the site as built at main `bd4adc0` (the hue-swap head): seven routes. Writing lives at `/gallery/writing` (the gallery
 holds the rose the writing page held); the record routes are `/projects` and
 `/journey` (journey holds the slate the profile page held); the card is
 `/socials` (it holds the blue the card route held). The home was re-hued from
