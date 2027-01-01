@@ -37,7 +37,7 @@ What slop is, why it happens, the four failure modes, the tells by family, the 1
 
 **The top 10 things Aswattha stopped doing**
 
-1. Inter for 70–85% of text → Figtree.
+1. Inter for 70–85% of text → Figtree + Source Serif 4.
 2. The indigo/sky/violet aurora wash behind every screen → flat neutral canvas + grain.
 3. Glowing dots in chrome (35–52 glowing elements per screen) → flat dots; glow only in the Canopy.
 4. 8–10.5 px uppercase tracked micro-labels (32 on History) → ≥11.5 px, no decorative uppercase.
@@ -124,7 +124,7 @@ These are the *seductive* principles that produce bad apps, stated the way a tea
 ## What the test deliberately does NOT flag (protect the brand)
 
 - The Canopy's additive glow, particle nodes and travelling pulses — a data moment, the one bright element.
-- Basteleur for the wordmark, poster titles and quotes.
+- Basteleur for the wordmark, poster moments and blockquotes; Source Serif 4 for reading and writing.
 - The squircle radius scale and the glass on functional chrome.
 - The voice: "A specification is a promise with a diff attached." — real content and a point of view are not slop.
 - JetBrains Mono on real instruments (counts, shortcuts, paths).

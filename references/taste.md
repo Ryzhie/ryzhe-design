@@ -4,7 +4,7 @@ The direction, the laws and the principles. Read this before touching any surfac
 
 ## The direction in one page
 
-**One system, two products, one person.** RYZHE is paper and ink, a closed token set, nine page hues, dither and halftone, metal controls where a hand meets a device. Aswattha is a thinking tool for a student: a true-black night (Onyx default, Ink option), a warm-paper day, one hue accent and a small set of semantic hues, Basteleur display over a heavy tight grotesque, a squircle radius scale, glass only on the functional layer, and the Canopy graph as the one place where light is allowed to bloom.
+**One system, two products, one person.** RYZHE is paper and ink, a closed token set, seven page hues and seven plate inks, dither and halftone, metal controls where a hand meets a device. Aswattha is a thinking tool for a student: a true-black night (Onyx default, Ink option), a warm-paper day, one hue accent and a small set of semantic hues, Basteleur wordmark/poster over Figtree chrome and Source Serif 4 reading text, a squircle radius scale, glass only on the functional layer, and the Canopy graph as the one place where light is allowed to bloom.
 
 **The look should be recognisable with the wordmark covered.** Show a screenshot of any core screen with the name hidden: the type, the palette, the block forms, the Canopy, the corner shape and the quiet chrome should still say whose product it is. If it could be any AI-built notes app, it fails the swap test.
 

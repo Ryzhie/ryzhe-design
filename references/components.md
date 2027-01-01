@@ -96,7 +96,7 @@ A block's kind is **inferred from the sentence as you type** and shown as a form
 | **Step** | number in a circle | 22 px teal numbered circle (mono), consecutive steps joined by a 1.5 px teal line | teal | 8 |
 | **Branch** | fork `⑂` | elbow from the parent marker, sky fork badge, foldable (`N deeper · folded`) | sky | 9 |
 | **Plain** | none / small dot | plain text 15 px `--ink-2` 1.55 | — | 0 |
-| **Heading** | none | Basteleur 22 px, no rail | — | H |
+| **Heading** | none | Source Serif 4 700, zero tracking (document heading); no rail | — | H |
 
 **Flow connectors** (block-to-block links): drawn in the margin gutter, 1.5 px, role-hued by relation (supports green, opposes rose, questions violet, defines sky, answers violet, expands accent, example teal); a dashed connector when the target is inferred and unconfirmed; margin chips name the link ("supports → Chain rule"); contrast's `vs` sits on the seam between the two poles. Hovering a block dims everything but its connectors. Specimen: `docs/images/block-forms/note-flow.webp`, `note-flow-day.webp`, `relations.webp`, `kind-picker.webp`, `source-annotations.webp`.
 

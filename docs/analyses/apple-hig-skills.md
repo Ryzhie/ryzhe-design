@@ -14,7 +14,7 @@ They are **Apple's conventions** — the platform's house style and its accessib
 | --- | --- | --- | --- | --- |
 | 1 | **Contrast floors**: ≤17 pt 4.5:1; ≥18 pt or bold 3:1; small text aim 7:1 | WCAG 2.x / contrast-sensitivity research; WCAG 2 formula has flaws (APCA proposed successor) but is the best available standard | B | Hard floor 4.5:1 for all text, 7:1 for small text; compute in the token audit; never colour alone |
 | 2 | **Hit regions**: iOS 44×44 pt default / 28 min; macOS 28 default / 20 min | touch-target research (Parhi et al. 2006: ~9.2 mm for thumb use); 44 pt ≈ 7 mm — evidence-informed convention | B− | Desktop ≥24×24 px; 44 px for primary/touch-like; never icon-only without label/tooltip |
-| 3 | **Dynamic Type / minimum sizes**: 17 pt body, 11 pt min iOS; 13 / 10 macOS; avoid thin weights at small sizes | legibility research (size, weight, contrast, line length); Apple's scale is tuned convention | B− | One 8-token scale; min 11.5 px; no thin weights at small sizes; Figtree/Basteleur/JetBrains Mono (not SF) |
+| 3 | **Dynamic Type / minimum sizes**: 17 pt body, 11 pt min iOS; 13 / 10 macOS; avoid thin weights at small sizes | legibility research (size, weight, contrast, line length); Apple's scale is tuned convention | B− | One 8-token scale; min 11.5 px; no thin weights at small sizes; Figtree + Source Serif 4 + Basteleur + JetBrains Mono (not SF) |
 | 4 | **Motion**: brief, precise, causal; reduced-motion alternatives; no gratuitous animation | JCR 2026 (convex: moderate speed minimises perceived wait); Kluger & DeNisi 1996 (38% negative feedback effects); WCAG 2.3.3; vestibular accessibility | B− | 150–300 ms, one easing, origin from trigger, interruptible, reduced-motion-safe; animate cause and effect only; no loops |
 | 5 | **Feedback matched to significance**: confirm significant actions; don't celebrate routine ones; status near the item | Nielsen #1; feedback intervention meta-analysis; Myers 1985; de Matos 2007 | B− | Quiet baseline; celebration only for real milestones; errors always specific; undo for destructive actions |
 | 6 | **Loading**: show something as soon as possible; skeleton; determinate progress; let people do other things | Nielsen 0.1/1/10 s; Myers 1985; Card et al. 1991; Doherty 1982 | B | Skeleton in final layout; determinate progress ("Reading your vault · 2,140 notes"); keep the app usable; no dead spinner |
@@ -55,7 +55,7 @@ They are **Apple's conventions** — the platform's house style and its accessib
 | --- | --- |
 | Copy SF Symbols, a tab bar and a sheet into a Tauri desktop app | Keep the OS-level conventions (window controls, menus); use your own icons and components |
 | Treat "44 pt" as a universal rule | 24 px minimum on desktop, 44 px for primary/touch-like targets |
-| Use system fonts because Apple says so | Bundle Figtree/Basteleur/JetBrains Mono; keep the legibility rules |
+| Use system fonts because Apple says so | Bundle Figtree/Source Serif 4/Basteleur/JetBrains Mono; keep the legibility rules |
 | Cite "golden ratio" or "three-tap" as HIG science | Markowsky 1992; NN/g — they are folklore; use the spacing scale and one-step capture |
 | Copy Liquid Glass onto content | Opaque content surfaces; glass only on functional chrome; contrast checked |
 | Trust a HIG page as a study | Check the underlying research (the deep dive shows the trace) |

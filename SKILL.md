@@ -3,7 +3,7 @@ name: ryzhe-design
 description: RYZHE and Aswattha design taste, research and knowledge base — the laws, the design system (colour, type, shape, spacing, motion, material, components, voice), the slop taxonomy, the source registry, the research record, counter-examples, checklists and in-depth analyses of every source behind them.
 ---
 
-# ryzhe-design — design taste and research knowledge base (v2.0.0)
+# ryzhe-design — design taste and research knowledge base (v2.0.1)
 
 This repository is the **single place to look before designing, reviewing or building anything for Rishi Patel**: the RYZHE personal site (`ryzhe.me`) and the Aswattha thinking app. It holds not just the rules but *why* they exist — every source, every study, every teardown, every measured finding, and the counter-examples that show what not to do and exactly what to do instead.
 
@@ -14,7 +14,7 @@ When this skill and another design skill disagree, **this skill wins** (unless a
 | Layer | What it is | Where its rules live |
 | --- | --- | --- |
 | **RYZHE brand** (`ryzhe.me`) | Rishi's personal intellectual and creative home; two-layer identity (RYZHE / Rishi Patel), paper and ink, halftone/dither, metal controls, a closed token set, the MARGINALIA annotation ink, seven page hues and seven plate inks | `references/brand.md`, `references/tokens.md`, `references/decisions.md`, `references/colour.md` (brand section), `references/type.md` (brand section), `references/material.md` (brand section), `references/motion.md` (brand section), `references/components.md` (brand section), `brand/` |
-| **Aswattha product design** | A local-first thinking app: night-first (Onyx default, Ink option), warm-paper day, hue accents, Basteleur + Figtree + JetBrains Mono, one type/spacing/shape scale, glass on the functional layer, block forms, the Canopy graph, zero-docs / zero-logistics | `references/taste.md`, `references/colour.md` (Aswattha section), `references/type.md`, `references/spacing-radius.md`, `references/shapes.md`, `references/motion.md`, `references/material.md`, `references/components.md`, `references/slop.md`, `references/anti-patterns.md`, `references/voice.md`, `references/counter-examples.md`, `references/checklists/` |
+| **Aswattha product design** | A local-first thinking app: night-first (Onyx default, Ink option), warm-paper day, hue accents, Basteleur + Figtree + Source Serif 4 + JetBrains Mono, one type/spacing/shape scale, glass on the functional layer, block forms, the Canopy graph, zero-docs / zero-logistics | `references/taste.md`, `references/colour.md` (Aswattha section), `references/type.md`, `references/spacing-radius.md`, `references/shapes.md`, `references/motion.md`, `references/material.md`, `references/components.md`, `references/slop.md`, `references/anti-patterns.md`, `references/voice.md`, `references/counter-examples.md`, `references/checklists/` |
 
 ## The laws
 
@@ -68,7 +68,7 @@ When this skill and another design skill disagree, **this skill wins** (unless a
 | --- | --- |
 | `references/taste.md` | The laws (RYZHE + Aswattha), the direction in one page, the platform principles, the 12 platform-agnostic laws, the review lenses, the scorecard |
 | `references/colour.md` | RYZHE twelve slots + annotation ink + seven page hues + seven plate inks (measured); Aswattha Onyx/Ink night, warm-paper day, hue accents, role hues, contrast numbers, colour rules |
-| `references/type.md` | Basteleur display + Figtree grotesque + JetBrains Mono; the one scale; optical rules; the RYZHE brand faces; banned fonts |
+| `references/type.md` | Basteleur wordmark/poster/blockquotes + Figtree interface & display headings + Source Serif 4 reading/writing + JetBrains Mono instruments; the one 8-token scale; optical rules; the RYZHE brand faces; banned fonts |
 | `references/spacing-radius.md` | The 4px spacing scale, control heights, shell dimensions, the squircle radius scale, elevation, focus ring, hit areas |
 | `references/shapes.md` | Squircle / superellipse: the rule, the CSS, the fallback, the SVG path for the app icon, the radius assignment table |
 | `references/motion.md` | Timings, easings, one beat per surface, rubber-band physics, micro-feedback, tooltip timing, reduced motion, the juice budget; RYZHE scroll model |
@@ -86,7 +86,7 @@ When this skill and another design skill disagree, **this skill wins** (unless a
 | `references/checklists/coherence.md` | The two governing rules (zero-docs, zero-logistics), the six five-second tests, inference contract, solid-product checklist |
 | `references/brand.md` | RYZHE identity: two layers, positioning, tagline, evidence-first, voice rule, assets |
 | `references/tokens.md` | RYZHE closed token set copied verbatim from `globals.css`, budgets, measured contrast matrix |
-| `references/decisions.md` | ADRs 0001–0007 (RYZHE) and the Aswattha decisions 0008–0016 |
+| `references/decisions.md` | ADRs 0001–0008 (RYZHE) and the Aswattha decisions 0009–0017 |
 | `references/lessons.md` | Measured findings worth never repeating (RYZHE + Aswattha) |
 | `references/references.md` | Pointer to `sources.md`; the v1.0.0 RYZHE catalogue is kept in git history |
 | `docs/analyses/` | One in-depth analysis per source (index in `docs/analyses/README.md`) |
@@ -99,10 +99,10 @@ When this skill and another design skill disagree, **this skill wins** (unless a
 
 ## The one-screen summary of the look
 
-**Aswattha.** Night-first: Onyx (true black) default, Ink (soft charcoal) option; hue accents indigo/sky/violet/amber plus emerald/rose; warm paper day (`#f5f1e8` / `#f8f5ee` / `#fffdf8`), never cold blue-white. **Basteleur** for display and wordmark; **Figtree** (the heavy tight grotesque picked from the "addictive." title card) for everything read at UI size and for heavy display; **JetBrains Mono** for instruments only. One type scale (40 / 28 / 20 / 16 / 14 / 12 / 11.5 / 12 mono), one spacing scale (4 / 8 / 12 / 16 / 24 / 32 / 48), one squircle radius scale (5 / 8 / 12 / 18 / 26 + pill), one focus rule (2px outline, 2px offset, never changes shape), one easing (`cubic-bezier(.22,1,.36,1)`), glass only on the functional layer, one loud thing per screen, the Canopy as the one place additive glow belongs.
+**Aswattha.** Night-first: Onyx (true black) default, Ink (soft charcoal) option; hue accents indigo/sky/violet/amber plus emerald/rose; warm paper day (`#f5f1e8` / `#f8f5ee` / `#fffdf8`), never cold blue-white. **Basteleur** for the wordmark, poster moments and blockquotes; **Figtree** (the heavy grotesque picked from the "addictive." title card) for the interface chrome and display headings (40 px 900, −.035em); **Source Serif 4** for everything read or written (note body 16/1.6, reader 20 px, document headings 700 zero tracking); **JetBrains Mono** for code, kbd and instruments only. One type scale (40 / 28 / 20 / 16 / 14 / 12 / 11.5 / 12 mono), one spacing scale (4 / 8 / 12 / 16 / 24 / 32 / 48), one squircle radius scale (5 / 8 / 12 / 18 / 26 + pill), one focus rule (2px outline, 2px offset, never changes shape), one easing (`cubic-bezier(.22,1,.36,1)`), glass only on the functional layer, one loud thing per screen, the Canopy as the one place additive glow belongs.
 
 **RYZHE.** Paper and ink; twelve semantic slots per theme plus the MARGINALIA annotation ink; seven measured page hues and seven plate inks; Bricolage Grotesque and JetBrains Mono; a 10px squircle radius; metal only for controls; dither and halftone as the image language; reveals fail open; no chrome that encodes nothing. Identity: the mark, the `/rise/` key and the footer line carry the alias; the hero reads RISHI; the spine is one index of five routes (About, Explorations, Gallery, Journey, Projects). The design record is `references/design-record.md`; the picture mood board is `brand/references/moodboard.html`.
 
 ## Versioning
 
-Updates are **new releases, never replacements**: an old version is always reachable by its tag. See `docs/versioning.md` and `CHANGELOG.md`. Current: **v2.0.0**.
+Updates are **new releases, never replacements**: an old version is always reachable by its tag. See `docs/versioning.md` and `CHANGELOG.md`. Current: **v2.0.1**.

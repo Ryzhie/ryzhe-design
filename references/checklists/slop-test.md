@@ -120,7 +120,7 @@ Manual floors (not in the script; check on the build):
 - [ ] C6 Body 1.5–1.7 line-height; long-form 1.6–1.75; headings 1.05–1.25.
 - [ ] C7 `tabular-nums`, one number format; mono for code/figures.
 - [ ] C8 No italic emphasis, no gradient text, no text baked in images.
-- [ ] C9 Prose uses the content face (characterful serif), not the UI face.
+- [ ] C9 Prose uses the content face (Source Serif 4), not the UI face (Figtree).
 
 ### D. Colour and contrast
 - [ ] D1 One neutral ramp tinted to the product's world; three text roles; surfaces never read as a colour.

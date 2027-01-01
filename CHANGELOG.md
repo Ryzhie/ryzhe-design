@@ -2,6 +2,19 @@
 
 All notable changes to the RYZHE design system and the Aswattha design taste knowledge base are recorded here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project uses [Semantic Versioning](https://semver.org/). An old version is always reachable by its tag; see `docs/versioning.md`.
 
+## [2.0.1] — 2027-01-01
+
+Patch: the type system is corrected to the one that landed in the app — the reading and writing face is **Source Serif 4**, not Figtree.
+
+### Changed
+
+- `references/type.md` — rewritten for the four faces: **Basteleur** (wordmark, poster moments, blockquotes), **Figtree** (interface chrome and display headings: 40 px 900, −.035em; headings 700; labels 500–600), **Source Serif 4** (variable 200–900 roman + italic, opsz 8–60: note body 16/1.6, note-stream and document headings 700 zero tracking, reader 20 px, history, publish preview, book descriptions / highlights / annotations, lexicon glosses, board cards, composers), **JetBrains Mono** (code, kbd, status, numerals). One 8-token scale unchanged: display 40 / title 28 / heading 20 / body 16 / small 14 / meta 12 / label 11.5 / mono 12; tracking derived from the size token; minimum 11.5 px. RYZHE Part 2 unchanged.
+- `references/decisions.md` §0012 — renamed "The interface is Figtree + Source Serif 4; Inter is banned" and rewritten to record the final roles; the stale "a reading-serif experiment is not the interface face" sentence is removed.
+- `SKILL.md`, `README.md`, `references/research-record.md`, `references/slop.md`, `references/counter-examples.md`, `references/components.md`, `references/taste.md`, `references/lessons.md` — face lists, the type-pass row, the Heading component row (Source Serif 4 700, zero tracking), and the RYZHE line (seven page hues and seven plate inks) updated to match.
+- `references/checklists/polish.md`, `habit-delight.md`, `coherence.md` — face lists and the type checks updated (four faces; display 40 / heading 20 / body 16 Source Serif 4 / meta 12 / label 11.5).
+- `docs/analyses/apple-hig-skills.md`, `docs/research/studies-deep-dive.md` — the font bundles in the HIG translations now list Source Serif 4.
+- `CHANGELOG.md` — the 2.0.0 colour note now reads seven page hues and seven plate inks, matching `references/colour.md`.
+
 ## [2.0.0] — 2026-12-31
 
 The knowledge-base release: the RYZHE brand layer is kept, and the Aswattha product-design layer is added with every source, study, teardown and correction behind it. Rishi's brief: *"the current ryzhe-design repo that I have isn't good enough… the colour and taste and everything is suboptimal there, so using these videos and sources and the design that we are using, update that design taste repo such that it has all the sources and in-depth analysis for all that you are using."*
@@ -9,7 +22,7 @@ The knowledge-base release: the RYZHE brand layer is kept, and the Aswattha prod
 ### Added — the design system
 
 - `references/taste.md` — Aswattha's seven design laws, the laws distilled from the research, the twelve platform-agnostic laws, the review lenses, the scorecard, the weekly craft loop.
-- `references/colour.md` (rewritten) — RYZHE twelve slots + nine page hues (kept, measured); **Aswattha Onyx** true black (`#050505`/`#0b0b0b`/`#121212`), **Ink** soft charcoal (`#0f0f0e`/`#151514`/`#1c1c1a`), **warm-paper day** (`#f5f1e8`/`#f8f5ee`/`#fffdf8`), warm-neutral inks, six hue accents, role hues, the 12-hue data wheel, measured contrast for every token.
+- `references/colour.md` (rewritten) — RYZHE twelve slots + seven page hues and seven plate inks (kept, measured); **Aswattha Onyx** true black (`#050505`/`#0b0b0b`/`#121212`), **Ink** soft charcoal (`#0f0f0e`/`#151514`/`#1c1c1a`), **warm-paper day** (`#f5f1e8`/`#f8f5ee`/`#fffdf8`), warm-neutral inks, six hue accents, role hues, the 12-hue data wheel, measured contrast for every token.
 - `references/type.md` (rewritten) — Basteleur display + **Figtree** heavy grotesque + JetBrains Mono; the one 8-token scale (40/28/20/16/14/12/11.5/12); tracking by role; optical rules; Inter banned; RYZHE faces kept.
 - `references/spacing-radius.md` — the 4 px grid, control heights, shell dimensions, the squircle radius scale (5/8/12/18/26 + pill), the four shadow steps, the one focus rule, hit areas.
 - `references/shapes.md` — squircles: the rule, `border-radius` + `corner-shape: squircle` with fallback, the n = 5 superellipse SVG path for the app icon, the radius assignment table, 4× crop proofs, honest evidence.
@@ -181,6 +194,7 @@ The brand as shipped on 22 December 2026: the first complete capture of RYZHE as
 - `brand/palette/` — dark, paper and page-hue swatch sheets generated from the tokens, plus the generator in `tools/`.
 - `docs/versioning.md` — the release rule and how to make a future update.
 
+[2.0.1]: https://github.com/Ryzhie/ryzhe-design/releases/tag/v2.0.1
 [2.0.0]: https://github.com/Ryzhie/ryzhe-design/releases/tag/v2.0.0
 [1.2.0]: https://github.com/Ryzhie/ryzhe-design/releases/tag/v1.2.0
 [1.1.0]: https://github.com/Ryzhie/ryzhe-design/releases/tag/v1.1.0

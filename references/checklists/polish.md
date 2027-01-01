@@ -57,7 +57,7 @@ Each item is a pass criterion. `[→ the coherence pass]` marks an item already 
 **A1. Typography**
 - [ ] `[P0]` No content text below 12px; eyebrows/keycaps ≥ 11px; no 8, 9, 9.5, 10 or 10.5px text anywhere (`typography.md › Ensuring Legibility`: desktop default 13 pt, minimum 10 pt; the coherence pass floor is stricter — keep 12px meta / 11.5px eyebrow).
 - [ ] `[P1]` Distinct font sizes in `styles/*.css` ≤ 12 (excluding poster 24–44px); every size goes through a `--fs-*` token (baseline: 21 literals, tokens used 3×).
-- [ ] `[P1]` One display face (Basteleur), one text face (the chosen serif), one mono (JetBrains Mono). No Inter (`typography.md › Conveying Hierarchy`; Linear / Arc / Bear: one type voice carried through).
+- [ ] `[P1]` Four faces: Basteleur (wordmark/poster/blockquotes), Figtree (UI chrome + display headings), Source Serif 4 (reading/writing), JetBrains Mono (instruments). No Inter (`typography.md › Conveying Hierarchy`; Linear / Arc / Bear: one type voice carried through).
 - [ ] `[P1]` No Light/Thin weight below 15px (`typography.md › Ensuring Legibility`).
 - [ ] `[P1]` Every screen has one `<h1>` (page title), one section level, one meta level — no two headings of the same visual weight for different ranks (Linear design refresh: hierarchy through scale jumps).
 - [ ] `[P0]` At content zoom 150%: no clipped labels, no overlapping controls, hierarchy intact (`accessibility.md › Vision`: support enlargement to 200%; Eden: scale jumps, not more labels).
@@ -319,7 +319,7 @@ Run `node handoffs/the polish research pass/apple-audit.mjs <apps/desktop/src>` 
 
 | Apple thing | Why not here | Translation |
 |---|---|---|
-| SF Symbols, SF Pro / New York | No SF font files; SF Symbols are Apple-only | One bundled icon set with a consistent stroke weight matched to text (Aswattha's own icons); Basteleur + the chosen text serif + JetBrains Mono |
+| SF Symbols, SF Pro / New York | No SF font files; SF Symbols are Apple-only | One bundled icon set with a consistent stroke weight matched to text (Aswattha's own icons); Basteleur + Figtree + Source Serif 4 + JetBrains Mono |
 | iOS tab bar / bottom navigation | Desktop app | Title-bar pinned tabs + sidebar + palette |
 | macOS menu bar / Dock menu | Tauri on Linux/WebKitGTK with custom decorations (`decorations: false`); no native menu in Rust | In-app command menu: palette (Ctrl+K) + visible app-menu button; native Tauri menu where the platform supports it |
 | Dynamic Type API | Web view has no Dynamic Type | App-level content zoom 80–150% on content surfaces only; verify at 150% |

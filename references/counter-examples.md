@@ -21,7 +21,7 @@ The fastest way to learn the taste is to look at the wrong thing beside the righ
 
 | # | Don't | Do | Evidence | Image |
 | --- | --- | --- | --- | --- |
-| 9 | Inter for 70–85% of the interface | **Figtree** (heavy grotesque from the "addictive." title card) for interface; **Basteleur** for wordmark/quotes; **JetBrains Mono** for instruments | slop tell #1; Rishi's design law (Inter is banned) | `../docs/images/type/reference-vs-figtree.webp` |
+| 9 | Inter for 70–85% of the interface | **Figtree** (heavy grotesque from the "addictive." title card) for interface chrome + display headings; **Source Serif 4** for reading/writing (note body 16/1.6, reader 20 px, headings 700 zero tracking); **Basteleur** for wordmark/poster/blockquotes; **JetBrains Mono** for instruments | slop tell #1; Rishi's design law (Inter is banned) | `../docs/images/type/reference-vs-figtree.webp` |
 | 10 | Nine sizes with near-duplicates (10/10.5/11/11.5/12/12.5/13/14/15.5/16/24/34/42); 45–82 off-scale nodes per screen | The 8-token scale: 40 / 28 / 20 / 16 / 14 / 12 / 11.5 / 12 mono | slop tells #2, #3; the one scale | `../docs/images/type/home-night.webp` |
 | 11 | 8–10.5 px uppercase tracked micro-labels (32 on History) | Minimum 11.5 px; uppercase only for a real label at 11.5 px 600; no decorative eyebrow | slop tell #5; legibility | `../docs/images/rev3/history.webp` |
 | 12 | Letter-spaced mono used as decoration (`PERSONAL IDENTITY · RISHI PATEL · UK`) | Plain Figtree for labels; mono only for real data | the chrome ban | — |

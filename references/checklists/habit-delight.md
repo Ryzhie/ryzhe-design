@@ -60,7 +60,7 @@ From `references/cross-platform.md › Vocabulary` and `› Conventions to check
 
 | Apple reference says | Tauri / desktop meaning | Aswattha implementation |
 |---|---|---|
-| SF Pro / New York / SF Symbols | The app's own font stack + one weight-matched icon set | Basteleur (display) + the chosen serif (body/UI) + JetBrains Mono (code/instruments); Lucide-style `Icon` component. No SF files, no SF Symbols. |
+| SF Pro / New York / SF Symbols | The app's own font stack + one weight-matched icon set | Basteleur (wordmark/poster/blockquotes) + Figtree (UI chrome + display headings) + Source Serif 4 (reading/writing) + JetBrains Mono (code/instruments); Lucide-style `Icon` component. No SF files, no SF Symbols. |
 | Dynamic Type | Page/font-size setting; `rem` units; app-level content zoom | Aswattha's content zoom (content surfaces only — never the title bar/sidebar/status bar; an earlier pass). Test 100–200% with hierarchy intact. |
 | Tab bar | Top-level sections in the title bar + sidebar; toolbar actions on the current view | `TitleBar` tabs + `Sidebar`; per-screen header actions. |
 | Sheet / popover / alert | Dialog or panel; popover; modal confirm only for destructive/irreversible | Existing `.modal` / palette; ensure an obvious way out and one short task. |
@@ -710,7 +710,7 @@ Score every screen 1–5 on each dimension; it is a **review tool**, not a measu
 
 | Dimension | The question | 1 | 5 |
 | --- | --- | --- | --- |
-| **Point of view** | Does this screen stand for something — can you name the one thing it would be remembered by? | interchangeable with any note app | unmistakably Aswattha: the block forms, the Canopy, Basteleur/Figtree, the voice |
+| **Point of view** | Does this screen stand for something — can you name the one thing it would be remembered by? | interchangeable with any note app | unmistakably Aswattha: the block forms, the Canopy, Basteleur/Figtree/Source Serif 4, the voice |
 | **Consistency** | Does it hold together as one system — one type scale, one colour system, one radius/spacing scale, one easing, one interaction grammar? | its own grey, its own radius, its own behaviour | the same product from screen 1 to screen 80; passes the token audit |
 | **Execution** | Is there real product craft — the human moment designed, the states, the copy, the motion finished? | the happy path only; "design theatre" | every state designed; errors keep the work; 1 px and optical alignment checked with crops |
 

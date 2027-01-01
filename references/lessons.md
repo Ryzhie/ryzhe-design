@@ -95,7 +95,7 @@ the code.
 
 ## Aswattha lessons (measured)
 
-- **Inter unchosen is the loudest default tell.** 70–85% of text in Inter read as template even with a real point of view. Figtree + one scale fixed it; the audit counts `0% Inter`.
+- **Inter unchosen is the loudest default tell.** 70–85% of text in Inter read as template even with a real point of view. Figtree for chrome + Source Serif 4 for reading + one scale fixed it; the audit counts `0% Inter`.
 - **Low-contrast "calm" grey fails on a real screen.** Night `--faint` 3.78:1 and day `--faint` 2.71:1 produced 230 failing nodes. Warm-neutral inks and a warm paper ground cleared every token to ≥4.5:1.
 - **Glow leaks.** The Canopy's additive glow is the one bright element; the same language in chrome gave 35–52 glowing elements per screen and made everything look generated. Delete the wash; keep the glow in the graph.
 - **A pill that mutates to 8 px on focus breaks trust.** Focus must never change radius, size or position; `border-radius: inherit` on the ring.

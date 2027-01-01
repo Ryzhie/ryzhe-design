@@ -138,9 +138,9 @@ Day moves from `#F1F5FB` / `#E9EEF7` to `#f5f1e8` / `#f8f5ee` / `#fffdf8`, with 
 
 Accent presets: indigo (default), sky, violet, amber, **emerald**, **rose**; each rewrites `--accent`, `--accent-hi`, `--accent-soft`, `--accent-line`, `--accent-glow`, `--accent-bloom` on the neutral base. Role hues (sky, green, amber, violet, rose, emerald, teal) never appear on buttons, tabs, borders or backgrounds without data meaning. The 12-hue Charm wheel is data only. `prefers-contrast: more` lifts muted inks and edges; `prefers-reduced-transparency` falls glass back to opaque.
 
-## 0012 — The interface face is Figtree; Inter is banned
+## 0012 — The interface is Figtree + Source Serif 4; Inter is banned
 
-Inter was 70–85% of visible text and the loudest "unchosen default" tell. **Figtree** (variable 300–900, roman + italic, SIL OFL) takes display, headings, body, UI and labels; Basteleur keeps the wordmark and quotes; JetBrains Mono keeps the instruments. One 8-token scale: display 40 / title 28 / heading 20 / body 16 / small 14 / meta 12 / label 11.5 / mono 12. Tracking by role (−0.03 / −0.015 / 0 / +0.01em). Minimum 11.5 px. A reading-serif experiment (Source Serif 4) is not the interface face.
+Inter was 70–85% of visible text and the loudest "unchosen default" tell. **Figtree** (variable 300–900, roman + italic, SIL OFL) takes the interface chrome and display headings — 900 for display (40 px, −.035em), 700 for headings and titles, 500–600 for labels, buttons and tabs. **Source Serif 4** (variable 200–900 roman + italic, opsz 8–60, SIL OFL) takes reading and writing text: note body 16/1.6, note-stream and document headings 700 with zero tracking, the reader 20 px, the history reading pane, the publish preview, book descriptions / highlights / annotations, lexicon glosses, board cards, and the composers. Basteleur keeps the wordmark, poster moments and blockquotes; JetBrains Mono keeps instruments (code, kbd, status, numerals). One 8-token scale: display 40 / title 28 / heading 20 / body 16 / small 14 / meta 12 / label 11.5 / mono 12. Tracking is derived from the size token (display −.03 to −.035, title −.022 to −.032, heading −.015, body / small / meta / label 0). Minimum 11.5 px; raw px sizes and the old \`--fs-*\` tokens were removed.
 
 ## 0013 — One squircle shape and one radius scale
 

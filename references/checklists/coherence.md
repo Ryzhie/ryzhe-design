@@ -14,7 +14,7 @@ Everything below is judged against these two rules. Where the current app fails,
 
 | # | Test | How a screen passes |
 |---|---|---|
-| 1 | **Where am I?** | One page title in plain words (Basteleur 34–40) and a one-line purpose in human language — never a paragraph of definitions. |
+| 1 | **Where am I?** | One page title in plain words (Figtree 900 display 40 px, or a Basteleur poster title) and a one-line purpose in human language — never a paragraph of definitions. |
 | 2 | **What is the one thing to do here?** | Exactly one primary button per view (ink pill). Everything else is secondary, ghost, or behind `⋯`. The primary action is the largest, highest-contrast control on the screen. |
 | 3 | **What are the things on screen?** | Objects have a recognisable icon and a plain name. No single-letter tiles, no letter codes (`T C S`), no sigils (`v1 ? ~ +`), no mono jargon chips (`12 chapters · neighbours first`). |
 | 4 | **What state is each thing in?** | State is a word + colour + dot, used with the same meaning everywhere. Colour is never the only carrier of meaning. |
@@ -78,7 +78,7 @@ An implementation thread is done only when all of these are measured true on the
 
 **Hierarchy / zero-documentation**
 - [ ] Each screen has exactly one `<h1>` and one primary (ink) button in the viewport at rest (dialogs: footer cancel + primary).
-- [ ] Page title ≥ 34px Basteleur; section titles 16/600 Inter Display; card titles 15–16/600; body ≥ 15px for prose; meta ≥ 12px.
+- [ ] Page title display 40 (Figtree 900, or a Basteleur poster); section titles heading 20/600 Figtree; card titles 16/600; body 16 Source Serif 4 for prose; meta ≥ 12px; label ≥ 11.5px.
 - [ ] No explanatory paragraph longer than one line under any page title; grep the screens for "DNA", "mirror", "metabol", "fingerprint", "clusters", "chains", "gloss", "read-only", "resume kept", "The system's state", "Kept in Think. None of it" — 0 hits in UI copy.
 - [ ] No letter chips (`T C S`), no raw sigils (`v1`, `~`, `+`), no `#000197` ids in any reading surface; Reader/History/Publish render marks, wikilinks and embeds as prose/cards (grep rendered text for `![[`, `**`, `==`, `{amber:` → 0 hits).
 - [ ] Welcome shows the product (Write/Link/See strip) and has no "later milestones" copy.

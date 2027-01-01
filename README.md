@@ -13,7 +13,7 @@ SKILL.md                      the router: laws, reading order, file map
 references/
   taste.md                    the laws, the direction, the platform principles, the scorecard
   colour.md                   RYZHE slots + hues; Aswattha Onyx/Ink/paper, accents, measured contrast
-  type.md                     Basteleur + Figtree + JetBrains Mono; the one scale; RYZHE faces
+  type.md                     Basteleur + Figtree + Source Serif 4 + JetBrains Mono; the one scale; RYZHE faces
   spacing-radius.md           the 4px grid, control heights, radius scale, focus, hit areas
   shapes.md                   squircles: the rule, CSS + fallback, the SVG superellipse, assignment
   motion.md                   one easing, four durations, rubber-band, tooltips, the juice budget
@@ -48,12 +48,12 @@ LICENSE
 - **The two Apple HIG skills** audited principle by principle: keep the evidence-backed floor, drop the chrome and the folklore.
 - **The teardowns**: Eden, ZettelFlow, Obsidian, AFFiNE, Anytype, BookOrbit + Calibre, plus the behavioural-design lineage and the premium-app / second-visit ideas.
 - **The deep dive**: the executive verdict, the 10 findings, the 5 claims we will not build on, the replication ledger, 35 counter-examples and the full bibliography with DOIs.
-- **The design system as shipped**: Onyx/Ink night and warm-paper day with measured contrast; Basteleur + Figtree + JetBrains Mono with one 8-token scale; the squircle shapes reference; one easing and four durations; glass on the functional layer; the eleven block forms; the eight neglected states.
+- **The design system as shipped**: Onyx/Ink night and warm-paper day with measured contrast; Basteleur + Figtree + Source Serif 4 + JetBrains Mono with one 8-token scale; the squircle shapes reference; one easing and four durations; glass on the functional layer; the eleven block forms; the eight neglected states.
 - **The checklists** as the gate: slop test, polish, habit/delight, coherence.
 - **The ten corrections** from the deep dive folded into the sources, analyses and research record.
 
 ## Versioning
 
-Updates are new versions, not replacements. Every old version stays reachable by its tag. See [docs/versioning.md](docs/versioning.md). Current: **v2.0.0**.
+Updates are new versions, not replacements. Every old version stays reachable by its tag. See [docs/versioning.md](docs/versioning.md). Current: **v2.0.1**.
 
 All rights reserved, Rishi Patel. Private.
