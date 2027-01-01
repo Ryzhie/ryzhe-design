@@ -4,7 +4,7 @@ The design taste and research knowledge base for **RYZHE** (`ryzhe.me`) and **As
 
 **Start with [SKILL.md](SKILL.md).** It states the laws, the reading order and maps every file.
 
-The short version: **RYZHE** is paper and ink — two layers, one person, a closed token set, nine measured page hues, metal only for controls, no chrome that encodes nothing. **Aswattha** is night-first (Onyx true black, Ink soft charcoal) with warm-paper day, Basteleur + Figtree + JetBrains Mono, one scale each for type, space and radius, squircle corners, glass only on the functional layer, block forms and the Canopy — and it refuses the dark patterns the research names.
+The short version: **RYZHE** is paper and ink — two layers, one person, a closed token set, the annotation ink, seven measured page hues and seven plate inks, metal only for controls, no chrome that encodes nothing; the design record and the picture mood board live in `references/design-record.md` and `brand/references/`. **Aswattha** is night-first (Onyx true black, Ink soft charcoal) with warm-paper day, Basteleur + Figtree + JetBrains Mono, one scale each for type, space and radius, squircle corners, glass only on the functional layer, block forms and the Canopy — and it refuses the dark patterns the research names.
 
 ## Layout
 
@@ -25,7 +25,7 @@ references/
   sources.md                  the registry: every video, skill, teardown, study — take, reject, grade
   research-record.md          how the design changed, and the ten corrections
   counter-examples.md         50+ "don't → do" pairs with before/after images
-  brand.md, tokens.md, decisions.md, lessons.md, references.md   the RYZHE layer
+  brand.md, tokens.md, decisions.md, lessons.md, references.md, design-record.md   the RYZHE layer
   checklists/
     slop-test.md              the binary release gate
     polish.md                 the polish checklist (HIG floor + desktop conventions)
@@ -36,13 +36,13 @@ docs/
   research/studies-deep-dive.md   the claim-by-claim trace to primary studies + bibliography
   images/                     before/after renders, block forms, rev-3 screens, type specimens, squircle crops
   versioning.md               the release rule
-brand/                        mark/, palette/, references/ (RYZHE)
+brand/                        mark/, palette/, references/ (RYZHE: hardware, moodboard, language, moodboard.html)
 tools/                        generate-palette.mjs, link-check.mjs
 CHANGELOG.md
 LICENSE
 ```
 
-## What is in v2.0.0
+## What is in v2.0.0 (on top of v1.1.0 and v1.2.0)
 
 - **The nine videos** Rishi sent — App Breakdown, Tim Gabe (×5), Enrico Tartarotti's Linear teardown — analysed claim by claim, traced to primary studies, with what we take, what we reject and counter-examples.
 - **The two Apple HIG skills** audited principle by principle: keep the evidence-backed floor, drop the chrome and the folklore.

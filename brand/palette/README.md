@@ -4,7 +4,7 @@ Generated from the token file, never by eye.
 
 - `dark.svg` — the twelve dark slots (nine neutrals, accent, accent-hover, data).
 - `paper.svg` — the same twelve slots on paper.
-- `page-hues.svg` — the nine page hues, dark and paper side by side.
+- `page-hues.svg` — the seven page hues, dark and paper side by side.
 
 Regenerate after any token change:
 

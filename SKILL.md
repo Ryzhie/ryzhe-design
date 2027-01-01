@@ -13,7 +13,7 @@ When this skill and another design skill disagree, **this skill wins** (unless a
 
 | Layer | What it is | Where its rules live |
 | --- | --- | --- |
-| **RYZHE brand** (`ryzhe.me`) | Rishi's personal intellectual and creative home; two-layer identity (RYZHE / Rishi Patel), paper and ink, halftone/dither, metal controls, nine page hues, closed token set | `references/brand.md`, `references/tokens.md`, `references/decisions.md`, `references/colour.md` (brand section), `references/type.md` (brand section), `references/material.md` (brand section), `references/motion.md` (brand section), `references/components.md` (brand section), `brand/` |
+| **RYZHE brand** (`ryzhe.me`) | Rishi's personal intellectual and creative home; two-layer identity (RYZHE / Rishi Patel), paper and ink, halftone/dither, metal controls, a closed token set, the MARGINALIA annotation ink, seven page hues and seven plate inks | `references/brand.md`, `references/tokens.md`, `references/decisions.md`, `references/colour.md` (brand section), `references/type.md` (brand section), `references/material.md` (brand section), `references/motion.md` (brand section), `references/components.md` (brand section), `brand/` |
 | **Aswattha product design** | A local-first thinking app: night-first (Onyx default, Ink option), warm-paper day, hue accents, Basteleur + Figtree + JetBrains Mono, one type/spacing/shape scale, glass on the functional layer, block forms, the Canopy graph, zero-docs / zero-logistics | `references/taste.md`, `references/colour.md` (Aswattha section), `references/type.md`, `references/spacing-radius.md`, `references/shapes.md`, `references/motion.md`, `references/material.md`, `references/components.md`, `references/slop.md`, `references/anti-patterns.md`, `references/voice.md`, `references/counter-examples.md`, `references/checklists/` |
 
 ## The laws
@@ -67,7 +67,7 @@ When this skill and another design skill disagree, **this skill wins** (unless a
 | File | What it holds |
 | --- | --- |
 | `references/taste.md` | The laws (RYZHE + Aswattha), the direction in one page, the platform principles, the 12 platform-agnostic laws, the review lenses, the scorecard |
-| `references/colour.md` | RYZHE twelve slots + nine page hues (measured); Aswattha Onyx/Ink night, warm-paper day, hue accents, role hues, contrast numbers, colour rules |
+| `references/colour.md` | RYZHE twelve slots + annotation ink + seven page hues + seven plate inks (measured); Aswattha Onyx/Ink night, warm-paper day, hue accents, role hues, contrast numbers, colour rules |
 | `references/type.md` | Basteleur display + Figtree grotesque + JetBrains Mono; the one scale; optical rules; the RYZHE brand faces; banned fonts |
 | `references/spacing-radius.md` | The 4px spacing scale, control heights, shell dimensions, the squircle radius scale, elevation, focus ring, hit areas |
 | `references/shapes.md` | Squircle / superellipse: the rule, the CSS, the fallback, the SVG path for the app icon, the radius assignment table |
@@ -92,7 +92,8 @@ When this skill and another design skill disagree, **this skill wins** (unless a
 | `docs/analyses/` | One in-depth analysis per source (index in `docs/analyses/README.md`) |
 | `docs/research/studies-deep-dive.md` | Claim-by-claim trace of the nine videos to primary studies: evidence grades, corrections, the 10 findings, the 5 claims we will not build on, 35 counter-examples |
 | `docs/images/` | Before/after renders, block forms, rev-3 screens, type specimens, squircle crops, the slop-test scorecard, Eden reference shots |
-| `brand/` | The RYZHE mark, palette sheets, supplied references |
+| `references/design-record.md` | RYZHE design record: Rishi's own design statements and corrections, the rulings (direction-v3, A1–A14) and where each record lives |
+| `brand/` | The RYZHE mark, palette sheets, the picture mood board (`brand/references/moodboard.html`) and the committed reference pictures (hardware, moodboard, language) |
 | `tools/generate-palette.mjs` | Regenerates the RYZHE palette sheets from tokens |
 | `tools/link-check.mjs` | Verifies every relative link and image path in the repo resolves |
 
@@ -100,7 +101,7 @@ When this skill and another design skill disagree, **this skill wins** (unless a
 
 **Aswattha.** Night-first: Onyx (true black) default, Ink (soft charcoal) option; hue accents indigo/sky/violet/amber plus emerald/rose; warm paper day (`#f5f1e8` / `#f8f5ee` / `#fffdf8`), never cold blue-white. **Basteleur** for display and wordmark; **Figtree** (the heavy tight grotesque picked from the "addictive." title card) for everything read at UI size and for heavy display; **JetBrains Mono** for instruments only. One type scale (40 / 28 / 20 / 16 / 14 / 12 / 11.5 / 12 mono), one spacing scale (4 / 8 / 12 / 16 / 24 / 32 / 48), one squircle radius scale (5 / 8 / 12 / 18 / 26 + pill), one focus rule (2px outline, 2px offset, never changes shape), one easing (`cubic-bezier(.22,1,.36,1)`), glass only on the functional layer, one loud thing per screen, the Canopy as the one place additive glow belongs.
 
-**RYZHE.** Paper and ink; twelve semantic slots per theme; nine measured page hues; Bricolage Grotesque and JetBrains Mono; a 10px squircle radius; metal only for controls; dither and halftone as the image language; reveals fail open; no chrome that encodes nothing.
+**RYZHE.** Paper and ink; twelve semantic slots per theme plus the MARGINALIA annotation ink; seven measured page hues and seven plate inks; Bricolage Grotesque and JetBrains Mono; a 10px squircle radius; metal only for controls; dither and halftone as the image language; reveals fail open; no chrome that encodes nothing. Identity: the mark, the `/rise/` key and the footer line carry the alias; the hero reads RISHI; the spine is one index of five routes (About, Explorations, Gallery, Journey, Projects). The design record is `references/design-record.md`; the picture mood board is `brand/references/moodboard.html`.
 
 ## Versioning
 

@@ -72,10 +72,12 @@ rules, artefacts and section marks. The hue is declared once as `--hue-<route>`,
 selected by `data-page`, and read everywhere as `--page-hue` through a registered
 `@property` so a page arrives in its colour over 240ms rather than flipping. Each
 hue is a desaturated ink that clears 4.5:1 against every surface of its theme;
-`check:contrast` measures all nine routes in both themes, so the hues are measured
-rather than chosen by eye. The global accent stays the identity colour on every
-route; page hues are local and never quiet (a hue at low alpha over near-black
-loses its chroma).
+`check:contrast` measures all seven routes in both themes, so the hues are
+measured rather than chosen by eye. The global accent stays the identity colour
+on every route; page hues are local and never quiet (a hue at low alpha over
+near-black loses its chroma). Each route also carries a plate ink — the hue
+travelled toward the text ink, selected in the same `[data-page]` rule and read
+only through `--page-ink-plate` (see `colour.md`).
 
 ## 0006 — The one radius became a 10px squircle (added)
 
@@ -104,42 +106,58 @@ material rather than a theme is intent: metal only for something operated by han
 or a plate that holds such controls; type, portrait, essay and record paper stay
 paper. (Authored on `swarm/material`, PROT-73; verify merge status.)
 
+## 0008 — The paper accent stays `#4A3D8F`; the brighter mass is recorded, not adopted (added; measured-alternate-not-adopted)
+
+A brighter paper mass, `#5B4CA8`, was measured against the locked `#4A3D8F` with
+the same WCAG 2.1 method that reproduces this bible's published table (council
+`pick.md` §A2, 24 December 2026; PROT-192's independent measurements agree to
+the hundredth). The candidate is viable — 6.32/6.21/5.78/5.32:1 on
+canvas/surface/elevated/hover, and 6.61:1 for on-signal text — so it passes
+every paper floor, but it is measurably weaker on every paper surface (worst
+pair 5.32 vs 6.87) and names no job the locked value cannot do. The bible's own
+rule decides it: the paper accent is deliberately darker to reach contrast, and
+the two theme values are one slot with two measured answers. **Decision: keep
+`#4A3D8F`.** `#5B4CA8` stands as the measured brighter-mass alternate; the
+recommendation and its numbers are recorded here so the question stays answered
+without being re-opened. No build change was made or proposed — this is a
+ratification record, not an amendment.
+
 ---
 
-# Aswattha decisions (0008–0016)
+# Aswattha decisions (0009–0017)
 
-## 0008 — Night is neutral black, not purple-black: Onyx default, Ink option
+## 0009 — Night is neutral black, not purple-black: Onyx default, Ink option
 
 The first build's night was `#07070c` with an indigo/sky/violet aurora wash — Rishi: *"the grey font colour at places really looks nasty… keep it black rather than purply."* Night becomes **Onyx** (`#050505` / `#0b0b0b` / `#121212`, neutral warm-edged glass) as the default, with **Ink** (`#0f0f0e` / `#151514` / `#1c1c1a`, soft charcoal) as an option persisted in settings (`data-night="onyx" | "ink"`). The aurora is deleted; coloured glow shadows are stripped from chrome (they survive only in the Canopy). Inks become warm-neutral (`#f4f1eb` … `#8f897d`).
 
-## 0009 — Day is warm paper, not cold blue-white
+## 0010 — Day is warm paper, not cold blue-white
 
 Day moves from `#F1F5FB` / `#E9EEF7` to `#f5f1e8` / `#f8f5ee` / `#fffdf8`, with warm brown-grey inks, warm shadows, warm-tinted glass and gentle grain (`--grain-op .035`). Rishi: *"for light mode don't keep it completely white, keep it on a off whitish or slightly paper like feel… it should feel rich."* Day role hues are darkened to clear 4.5:1 (5.13–6.79:1); `--faint` rises from 2.71:1 to 5.47:1.
 
-## 0010 — Six hue accents, one accent at a time; role hues are semantic only
+## 0011 — Six hue accents, one accent at a time; role hues are semantic only
 
 Accent presets: indigo (default), sky, violet, amber, **emerald**, **rose**; each rewrites `--accent`, `--accent-hi`, `--accent-soft`, `--accent-line`, `--accent-glow`, `--accent-bloom` on the neutral base. Role hues (sky, green, amber, violet, rose, emerald, teal) never appear on buttons, tabs, borders or backgrounds without data meaning. The 12-hue Charm wheel is data only. `prefers-contrast: more` lifts muted inks and edges; `prefers-reduced-transparency` falls glass back to opaque.
 
-## 0011 — The interface face is Figtree; Inter is banned
+## 0012 — The interface face is Figtree; Inter is banned
 
 Inter was 70–85% of visible text and the loudest "unchosen default" tell. **Figtree** (variable 300–900, roman + italic, SIL OFL) takes display, headings, body, UI and labels; Basteleur keeps the wordmark and quotes; JetBrains Mono keeps the instruments. One 8-token scale: display 40 / title 28 / heading 20 / body 16 / small 14 / meta 12 / label 11.5 / mono 12. Tracking by role (−0.03 / −0.015 / 0 / +0.01em). Minimum 11.5 px. A reading-serif experiment (Source Serif 4) is not the interface face.
 
-## 0012 — One squircle shape and one radius scale
+## 0013 — One squircle shape and one radius scale
 
 Every rounded corner is a squircle (`corner-shape: squircle`, superellipse n ≈ 5) with `border-radius` from one scale (5 / 8 / 12 / 18 / 26 + pill); pills stay round. The app icon is the n = 5 superellipse SVG path (100 px inset at 1024). The fallback is a plain rounded corner — no JS shim, no clip-path on scrolling panels. Rishi: *"PLEASE USE SQUIRCLES…"*. Evidence: curvature preference modest; squircle-vs-rounded advantage untested — brand craft, not science.
 
-## 0013 — Glass on the functional layer only
+## 0014 — Glass on the functional layer only
 
 Translucent glass (tint + blur 22 px + saturate + rim + inset top highlight + noise) is for chrome: title bar, sidebar, status bar, menus, popovers, palette, hover card, modal frames. Content (note body, editor, source reader, settings panels) is opaque `--panel-solid`. Four strengths: off / subtle / regular / strong; one per layer. Glow only in the Canopy. No aurora, no wash blobs, no glassmorphic cards on the canvas.
 
-## 0014 — One easing, four durations, and know what not to animate
+## 0015 — One easing, four durations, and know what not to animate
 
 `--ease: cubic-bezier(.22,1,.36,1)` and `--ease-move`; durations 120 / 180 / 240 / 400 ms. Menus animate from the trigger; tooltips first after ~700 ms then instant; safe triangle + hover intent; rubber-band 40 px at 0.3 resistance, 460 ms spring-back; no animation on keyboard actions or high-frequency surfaces; idle = zero frames; reduced motion removes travel, keeps information.
 
-## 0015 — Block forms, not sigils; inference over administration
+## 0016 — Block forms, not sigils; inference over administration
 
 Blocks have eleven visual forms (Claim, Question, Definition, Evidence, Contrast, Fleeting, Aside, Step, Branch, Plain, Heading); the kind is inferred from the sentence as you type with a one-tap picker (`K`); flow connectors and margin chips show what a block connects to; sources render in their real formats (PDF/EPUB/image/audio) with locators and dynamic annotations; relations are a living strip + one-motion relate flow + inline shorthand. This is Design Laws 1 and 7 made concrete.
 
-## 0016 — The dark-pattern line is a ship-blocker; no PBL
+## 0017 — The dark-pattern line is a ship-blocker; no PBL
 
 No infinite scroll, autoplay, variable rewards, loot boxes, loss-framed streaks or progress, guilt/confirmshaming copy, fake urgency, default-on notifications or telemetry, roach motel, forced classification, playing by appointment, points/badges/leaderboards/XP for thinking. If a technique would make the person feel used if it were explained, it does not ship. Growth is competence feedback on real work; the EU Digital Fairness Act proposal (COM(2026) 1100, Nov 2026) names several of these as "addictive design".
