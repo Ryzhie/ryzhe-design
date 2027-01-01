@@ -81,7 +81,7 @@ looking for a problem that no longer exists.
 A gate asserting a removed feature is a false-alarm generator. Fix the list, not
 the code.
 
-## Local tooling gotchas (device `pzyche`)
+## Local tooling gotchas (the build machine)
 
 - `next dev` does not hydrate here. Judge everything against
   `npm run build && npm start`.
@@ -90,3 +90,18 @@ the code.
   pixel measurement.
 - Tooling for real font work: `fonttools`, `pyftsubset`, `woff2_compress`,
   Pillow.
+
+---
+
+## Aswattha lessons (measured)
+
+- **Inter unchosen is the loudest default tell.** 70–85% of text in Inter read as template even with a real point of view. Figtree + one scale fixed it; the audit counts `0% Inter`.
+- **Low-contrast "calm" grey fails on a real screen.** Night `--faint` 3.78:1 and day `--faint` 2.71:1 produced 230 failing nodes. Warm-neutral inks and a warm paper ground cleared every token to ≥4.5:1.
+- **Glow leaks.** The Canopy's additive glow is the one bright element; the same language in chrome gave 35–52 glowing elements per screen and made everything look generated. Delete the wash; keep the glow in the graph.
+- **A pill that mutates to 8 px on focus breaks trust.** Focus must never change radius, size or position; `border-radius: inherit` on the ring.
+- **Ten type sizes is not a hierarchy.** Near-identical sizes (10/10.5/11/11.5/12/12.5/13) flatten every screen; 8 tokens with real jumps (40/28/20/16) do the work.
+- **A 10-step onboarding is a symptom.** The first run that worked was: write one thought → see it saved in the vault → go. No tour.
+- **The best states test is to break it on purpose.** Offline, slow, error, empty, long text, undo — every one with the same template: what happened, what to do next, your work is kept, one action.
+- **A design rationale is a claim, not a fact.** "The AI says it added undo" was false; Playwright asserting text preserved on error and Undo restoring was the proof.
+- **Local-first is the strongest "feel solid" move.** A save that waits on the network is felt; a note that appears instantly and syncs quietly is not.
+- **The 5-user law is an average.** Some 5-user groups find ~55% of problems; 5–10 per round, silently, on the real task.
